@@ -1,0 +1,1 @@
+This page is for documenting the IPC protocol. This is important for developers who are trying to create p2p applications with Takeetoe in a language without a wrapper.

@@ -1,0 +1,1 @@
+For documenting the internal Takeetoe protocol. This is important for developers who are trying to write their own Takeetoe node or are contributing to the project.
